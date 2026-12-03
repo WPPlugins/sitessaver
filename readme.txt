@@ -4,7 +4,7 @@ Tags: backup, restore, migration, google drive, schedule
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.6.5
+Stable tag: 1.6.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -78,6 +78,16 @@ The previous database is kept until the restore has finished, and the files it r
 
 Include the reference code from the error message and the log from Help > Troubleshooting Log when you ask for help on the support forum.
 
+== Screenshots ==
+
+1. Backups: every backup on this server with its label, size and date, plus restore, download and delete.
+2. Export: choose what goes into the backup and where to save it, then start it.
+3. Export in progress: each step is shown, and you can close the page while the backup keeps running on the server.
+4. Import: drop a backup ZIP onto the page to restore it or move a site to a new domain.
+5. Restore in progress: the database and files are put back step by step.
+6. Schedule: automatic daily and monthly backups, with retention and an email report after each run.
+7. Settings: connect Google Drive for off-site copies and choose who gets the backup emails.
+
 == External services ==
 
 SitesSaver works without contacting any outside service. Local backups, restores and migration stay on your server. The plugin only connects to outside services when you choose to connect Google Drive. The services involved are listed below.
@@ -115,6 +125,9 @@ The Help page has an optional Donate link to PayPal (https://www.paypal.com/ncp/
 * Remix Icon 3.5.0 (icon font, a subset with only the icons the plugin uses: `assets/fonts/remixicon.woff2`, `assets/css/icons.css`). Copyright Remix Design. License: Apache License 2.0, see `assets/fonts/remixicon-LICENSE.txt`. Source: https://remixicon.com/
 
 == Changelog ==
+
+= 1.6.6 =
+* Changed: updates now come from the WordPress.org plugin directory. The GitHub updater and its Settings section are removed. Sites on an earlier GitHub build move over with this update.
 
 = 1.6.5 =
 * Changed: an uploaded backup is stored piece by piece and joined once every piece is in. Large uploads finish over several short requests, and the piece size follows the server's upload limit.
@@ -183,6 +196,9 @@ The Help page has an optional Donate link to PayPal (https://www.paypal.com/ncp/
 * Warning when the backup folder is reachable from the web.
 
 == Upgrade Notice ==
+
+= 1.6.6 =
+Updates now come from WordPress.org. Recommended for sites that installed SitesSaver from GitHub.
 
 = 1.6.5 =
 Safer handling of uploaded backups and storage folder paths. Recommended for all users.
